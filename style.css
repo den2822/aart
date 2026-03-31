@@ -1,0 +1,256 @@
+body {
+	background-color: lightgrey;
+	font-family: Arial, sans-serif;
+	font-size: 16px;
+	color: black;
+}
+.sticky {
+  width: 80%;           /* Обязательно задаем ширину */
+  margin: 0 auto;         /* 0 сверху/снизу, auto слева/справа = центр */
+  border: 2px purple; /* Рамка, чтобы видеть границы блока */
+  padding: 20px;          /* Отступ внутри, чтобы текст не лип к краям */
+  position: -webkit-sticky;
+  position: sticky;
+  top: 0;
+  background-color: grey;
+}
+
+
+.container{
+    width: 80%;           /* Обязательно задаем ширину */
+    margin: 0 auto;         /* 0 сверху/снизу, auto слева/справа = центр */
+    border: 2px solid gold; /* Рамка, чтобы видеть границы блока */
+    padding: 20px;          /* Отступ внутри, чтобы текст не лип к краям */
+    background-color: #f9f9f9;
+
+}
+.container2{
+    width: 80%;           /* Обязательно задаем ширину */
+    margin: 0 auto;         /* 0 сверху/снизу, auto слева/справа = центр */
+    border: 2px solid gold; /* Рамка, чтобы видеть границы блока */
+    padding: 20px;          /* Отступ внутри, чтобы текст не лип к краям */
+    background-color: #f9f9f9;
+    text-align: center;
+
+    align-items: center;    
+
+}
+p.cent
+{
+     margin: auto;
+     font-family: Arial, Helvetica, saans-serif;
+     animation-duration: 3s;
+     animation-name: slidein;
+     text-align: center;
+
+     align-items: center; 
+
+
+}
+
+.developer {
+    margin-bottom: 30px;
+    padding: 15px;
+    
+}
+
+.developer img {
+    max-width: 200px;
+    height: auto;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+.razr {
+    text-align: center;
+    font-weight: bold;
+    color: #333;
+
+    
+}
+
+
+
+
+
+
+
+font.main-title{
+	color: blue;
+	text-align: center;
+}
+a.up{
+	color: black;
+	font-family: 'Courier New', monospace;
+	font-weight: bold;
+	text-decoration: none;
+	
+}
+a:hover{
+	color:#0000FF
+}
+a:active{
+	color:	#FF0000;
+	text-decoration: underlines;
+}
+a:visited{
+	color:#800000;
+}
+
+
+p
+{
+     margin: auto;
+     font-family: Arial, Helvetica, saans-serif;
+     text-align: justify;
+     animation-duration: 3s;
+     animation-name: slidein;
+
+
+}
+.gold
+{
+     color: gold;
+     font-family: 'Comic Sans MS', cursive, sans-serif;
+     text-align: justify;
+     font-weight: bold;
+     background: url("water.gif");
+     background-size: cover;
+}
+li
+{
+      font-family: Arial, Helvetica, saans-serif;
+}
+h1.green{
+       color: green;
+       font-size: 30px;
+       font-family:'Comic Sans MS', cursive, sans-serif;
+	animation-duration: 3s;
+     animation-name: slideinforh;
+}
+
+h1.red{
+       color: darkred;
+       font-size: 30px;
+       font-family:'Comic Sans MS', cursive, sans-serif;
+       animation-duration: 3s;
+       animation-name: slideinforh;
+}
+h1.blue{
+       color: blue;
+       font-size: 30px;
+       font-family:'Comic Sans MS', cursive, sans-serif;
+       animation-duration: 3s;
+       animation-name: slideinforh;
+}
+
+@keyframes slidein {
+  from {
+    margin-left: 100%;
+    width: 300%;
+  }
+
+  to {
+    margin-left: 0%;
+    width: 100%;
+  }
+}
+
+@keyframes slideinforh {
+  from {
+    margin-left: 100%;
+    width: 300%;
+  }
+
+  to {
+    margin-left: 0%;
+    width: 100%;
+  }
+
+  75% {
+    font-size: 300%;
+    margin-left: 25%;
+    width: 150%;
+  }
+}
+
+.pick{
+     animation-duration: 3s;
+     animation-name: slideinforpick;
+}
+
+
+
+@keyframes slideinforpick {
+  from {
+    margin-up: 100%;
+    rotate: 45deg;
+    width: 120%;
+  }
+
+  to {
+    rotate: 765deg;
+    margin-up: 0%;
+    width: 100%;
+    high: auto;
+  }
+
+  75% {
+    rotate: 675deg;
+    margin-up: 25%;
+    width: 250%;
+    high: auto;
+  }
+}
+
+
+.spin{
+     animation-duration: 3s;
+     animation-name: spiner;
+     animation-iteration-count: infinite; /* Бесконечное повторение */
+}
+
+
+
+@keyframes spiner {
+  from {
+    rotate: 0deg;
+  }
+  to {
+    rotate: 360deg;
+  }
+}
+
+.spinback{
+     animation-duration: 3s;
+     animation-name: spinerback;
+     animation-iteration-count: infinite; /* Бесконечное повторение */
+}
+
+
+
+@keyframes spinerback {
+  from {
+    rotate: 0deg;
+  }
+  to {
+    rotate: -360deg;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
